@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "com.example.film.grpc";
+
+option java_multiple_files = true;
+
+service FilmStatsService{
+  rpc CountFilms(CountRequest) returns (CountResponse);
+}
+
+message CountRequest {}
+
+message CountResponse {
+  int64 total_count = 1;
+}
